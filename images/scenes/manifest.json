@@ -1,0 +1,49 @@
+{
+  "001": {
+    "status": "not_found"
+  },
+  "009": {
+    "status": "ok",
+    "file": "images/scenes/scene_009.jpg",
+    "title": "File:Trajan's Column - NMR - panel 017 C.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Trajan%27s_Column_-_NMR_-_panel_017_C.jpg/1280px-Trajan%27s_Column_-_NMR_-_panel_017_C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "Public domain",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Jmabel\" title=\"User:Jmabel\">Joe Mabel</a>"
+  },
+  "025": {
+    "status": "ok",
+    "file": "images/scenes/scene_025.jpg",
+    "title": "File:Drawing, sketch-book (BM 1898,1123.3.25).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Drawing%2C_sketch-book_%28BM_1898%2C1123.3.25%29.jpg/1280px-Drawing%2C_sketch-book_%28BM_1898%2C1123.3.25%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "Public domain",
+    "artist": ""
+  },
+  "032": {
+    "status": "not_found"
+  },
+  "046": {
+    "status": "ok",
+    "file": "images/scenes/scene_046.jpg",
+    "title": "File:Drawing, sketch-book (BM 1898,1123.3.25).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Drawing%2C_sketch-book_%28BM_1898%2C1123.3.25%29.jpg/1280px-Drawing%2C_sketch-book_%28BM_1898%2C1123.3.25%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "Public domain",
+    "artist": ""
+  },
+  "078": {
+    "status": "ok",
+    "file": "images/scenes/scene_078.jpg",
+    "title": "File:Drawing, sketch-book (BM 1898,1123.3.34).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Drawing%2C_sketch-book_%28BM_1898%2C1123.3.34%29.jpg/1280px-Drawing%2C_sketch-book_%28BM_1898%2C1123.3.34%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "Public domain",
+    "artist": ""
+  },
+  "086": {
+    "status": "not_found"
+  },
+  "146": {
+    "status": "not_found"
+  },
+  "155": {
+    "status": "not_found"
+  }
+}
