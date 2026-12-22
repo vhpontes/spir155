@@ -19,7 +19,11 @@
     "artist": ""
   },
   "032": {
-    "status": "not_found"
+    "status": "ok",
+    "file": "images/scenes/scene_032.jpg",
+    "title": "File:Colonna Traiana. Reliëf Plaat nummer 24 Aanval op een Romeins fort (Scène 32), GD004056.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Colonna_Traiana._Reli%C3%ABf_Plaat_nummer_24_Aanval_op_een_Romeins_fort_%28Sc%C3%A8ne_32%29%2C_GD004056.jpg/1280px-Colonna_Traiana._Reli%C3%ABf_Plaat_nummer_24_Aanval_op_een_Romeins_fort_%28Sc%C3%A8ne_32%29%2C_GD004056.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "Public domain"
   },
   "046": {
     "status": "ok",
@@ -38,12 +42,24 @@
     "artist": ""
   },
   "086": {
-    "status": "not_found"
+    "status": "ok",
+    "file": "images/scenes/scene_086.jpg",
+    "title": "File:063 Conrad Cichorius, Die Reliefs der Traianssäule, Tafel LXIII.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/063_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXIII.jpg/1280px-063_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXIII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "Public domain"
   },
   "146": {
-    "status": "not_found"
+    "status": "ok",
+    "file": "images/scenes/scene_146.jpg",
+    "title": "File:107 Conrad Cichorius, Die Reliefs der Traianssäule, Tafel CVII.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/107_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CVII.jpg/1280px-107_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CVII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "Public domain"
   },
   "155": {
-    "status": "not_found"
+    "status": "ok",
+    "file": "images/scenes/scene_155.jpg",
+    "title": "File:112 Conrad Cichorius, Die Reliefs der Traianssäule, Tafel CXII.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/112_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CXII.jpg/1280px-112_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CXII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "Public domain"
   }
 }
