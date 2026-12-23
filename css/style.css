@@ -112,3 +112,12 @@ html, body { overflow-x: hidden; }
   .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .controls { flex-direction: column; align-items: stretch; }
 }
+
+/* SPIR155: ficha de sala no modal */
+.modal-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+.modal-nav { display: flex; gap: 6px; }
+.modal-media { margin: 12px 0; padding: 10px; border: 1px solid var(--border); background: #fffdf9; }
+.modal-thumb { display: block; width: 100%; max-height: 240px; object-fit: contain; background: var(--marble-2); margin-bottom: 8px; }
+.modal-meta { display: block; color: var(--muted); }
+.review-alert { margin: 8px 0 0; padding: 6px 10px; border-left: 3px solid var(--purple); background: #fff9ee; color: var(--purple); font-size: 0.95rem; }
+.scene-placeholder { padding: 24px; text-align: center; border: 1px dashed var(--border); color: var(--muted); }
