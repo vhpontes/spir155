@@ -104,3 +104,11 @@ dialog input, dialog select, dialog textarea { width: 100%; margin-top: 4px; }
   margin-top: 32px; padding: 18px; text-align: center;
   border-top: 3px double var(--bronze); color: var(--muted);
 }
+
+/* SPIR155: evitar overflow horizontal no mobile */
+html, body { overflow-x: hidden; }
+.controls > * { min-width: 0; max-width: 100%; }
+@media (max-width: 600px) {
+  .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .controls { flex-direction: column; align-items: stretch; }
+}
