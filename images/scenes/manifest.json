@@ -1,9 +1,15 @@
 {
   "010": {
-    "status": "not_found"
+    "status": "not_found",
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_010_raw.png"
   },
   "012": {
-    "status": "not_found"
+    "status": "not_found",
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_012_raw.jpg"
   },
   "015": {
     "status": "not_found"
@@ -24,6 +30,841 @@
     "status": "not_found"
   },
   "024": {
-    "status": "not_found"
+    "status": "not_found",
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_024_raw.jpg"
+  },
+  "001": {
+    "commons_title": "File:032 Conrad Cichorius, Die Reliefs der Traianssäule, Tafel XXXII.jpg",
+    "kind": "plate",
+    "tag": "cichorius",
+    "plate_roman": "XXXII",
+    "needs_review": false,
+    "status": "staging_review"
+  },
+  "002": {
+    "commons_title": "File:Trajan donnant le signale de départ 2.jpg",
+    "kind": "view",
+    "tag": "view",
+    "needs_review": true,
+    "status": "staging_review"
+  },
+  "004": {
+    "commons_title": "File:Trajan donnant le signale de départ 4.jpg",
+    "kind": "view",
+    "tag": "view",
+    "needs_review": true,
+    "status": "staging_review"
+  },
+  "014": {
+    "commons_title": "File:Roma 1000 14.jpg",
+    "kind": "view",
+    "tag": "view",
+    "needs_review": true,
+    "status": "staging_review"
+  },
+  "016": {
+    "commons_title": "File:058 Conrad Cichorius, Die Reliefs der Traianssäule, Tafel LVIII.jpg",
+    "kind": "plate",
+    "tag": "cichorius",
+    "plate_roman": "LVIII",
+    "needs_review": false,
+    "status": "staging_review"
+  },
+  "017": {
+    "commons_title": "File:Roma 1000 17.jpg",
+    "kind": "view",
+    "tag": "view",
+    "needs_review": true,
+    "status": "staging_review"
+  },
+  "023": {
+    "commons_title": "File:Colonna Traiana e Chiesa del Santissimo Nome di Maria al Foro Traiano - Roma.jpg",
+    "kind": "view",
+    "tag": "view",
+    "needs_review": true,
+    "status": "staging_review"
+  },
+  "025": {
+    "commons_title": "File:Colonne Trajane - Rome (IT62) - 2021-08-25 - 2.jpg",
+    "kind": "view",
+    "tag": "view",
+    "needs_review": true,
+    "status": "staging_review"
+  },
+  "028": {
+    "commons_title": "File:L'Illustration 28 septembre 1940 (2).jpg",
+    "kind": "offtopic",
+    "tag": "offtopic",
+    "needs_review": true,
+    "status": "rejected_offtopic"
+  },
+  "029": {
+    "commons_title": "File:Рим - panoramio (29).jpg",
+    "kind": "view",
+    "tag": "view",
+    "needs_review": true,
+    "status": "staging_review"
+  },
+  "038": {
+    "commons_title": "File:Top columna trajana dome SS Nome di Maria Rome.jpg",
+    "kind": "view",
+    "tag": "view",
+    "needs_review": true,
+    "status": "staging_review"
+  },
+  "040": {
+    "commons_title": "File:Drawing, sketch-book (BM 1898,1123.3.30).jpg",
+    "kind": "drawing",
+    "tag": "sketch",
+    "catalog_ref": "BM 1898,1123.3.30",
+    "needs_review": true,
+    "status": "staging_review"
+  },
+  "041": {
+    "commons_title": "File:Drawing, sketch-book (BM 1898,1123.3.41).jpg",
+    "kind": "drawing",
+    "tag": "sketch",
+    "catalog_ref": "BM 1898,1123.3.41",
+    "needs_review": true,
+    "status": "staging_review"
+  },
+  "043": {
+    "commons_title": "File:Fonds André Raymond (1925-2011) - Tunisie - Maktar - Vue du site historique (MédiHAL 4224637).jpg",
+    "kind": "offtopic",
+    "tag": "offtopic",
+    "needs_review": true,
+    "status": "rejected_offtopic"
+  },
+  "044": {
+    "commons_title": "File:Trajan donnant le signale de départ 3.jpg",
+    "kind": "view",
+    "tag": "view",
+    "needs_review": true,
+    "status": "staging_review"
+  },
+  "047": {
+    "commons_title": "File:Columna lui Traian din Roma1.jpg",
+    "kind": "view",
+    "tag": "view",
+    "needs_review": true,
+    "status": "staging_review"
+  },
+  "048": {
+    "commons_title": "File:Fonds André Raymond (1925-2011) - Tunisie - Maktar - Vue du site historique (MédiHAL 4224637).jpg",
+    "kind": "offtopic",
+    "tag": "offtopic",
+    "needs_review": true,
+    "duplicate_of": "043",
+    "status": "rejected_offtopic"
+  },
+  "052": {
+    "commons_title": "File:L'Image et le Pouvoir - Mur de Trajan.jpg",
+    "kind": "view",
+    "tag": "view",
+    "needs_review": true,
+    "status": "staging_review"
+  },
+  "053": {
+    "commons_title": "File:085 Conrad Cichorius, Die Reliefs der Traianssäule, Tafel LXXXV.jpg",
+    "kind": "plate",
+    "tag": "cichorius",
+    "plate_roman": "LXXXV",
+    "needs_review": false,
+    "status": "staging_review"
+  },
+  "054": {
+    "commons_title": "File:Trajan's Column - NMR - panel 121 B.jpg",
+    "kind": "panel",
+    "tag": "nmr",
+    "catalog_ref": "panel 121 B",
+    "needs_review": true,
+    "status": "staging_review"
+  },
+  "057": {
+    "commons_title": "File:014 Conrad Cichorius, Die Reliefs der Traianssäule, Tafel XIV.jpg",
+    "kind": "plate",
+    "tag": "cichorius",
+    "plate_roman": "XIV",
+    "needs_review": false,
+    "status": "staging_review"
+  },
+  "058": {
+    "commons_title": "File:Fonds André Raymond (1925-2011) - Tunisie - Maktar - Vue du site historique (MédiHAL 4224637).jpg",
+    "kind": "offtopic",
+    "tag": "offtopic",
+    "needs_review": true,
+    "duplicate_of": "043",
+    "status": "rejected_offtopic"
+  },
+  "062": {
+    "commons_title": "File:Drawing, sketch-book (BM 1898,1123.3.30).jpg",
+    "kind": "drawing",
+    "tag": "sketch",
+    "catalog_ref": "BM 1898,1123.3.30",
+    "needs_review": true,
+    "duplicate_of": "040",
+    "status": "staging_review"
+  },
+  "064": {
+    "commons_title": "File:Drawing, sketch-book (BM 1898,1123.3.10).jpg",
+    "kind": "drawing",
+    "tag": "sketch",
+    "catalog_ref": "BM 1898,1123.3.10",
+    "needs_review": true,
+    "status": "staging_review"
+  },
+  "066": {
+    "commons_title": "File:Drawing, sketch-book (BM 1898,1123.3.27).jpg",
+    "kind": "drawing",
+    "tag": "sketch",
+    "catalog_ref": "BM 1898,1123.3.27",
+    "needs_review": true,
+    "status": "staging_review"
+  },
+  "069": {
+    "commons_title": "File:Trajanssäule im Forum Romanum in Rom - LABW - Generallandesarchiv Karlsruhe 69 Baden, Sammlung 1995 F I Nr. 91, 260.jpg",
+    "kind": "view",
+    "tag": "view",
+    "needs_review": true,
+    "status": "staging_review"
+  },
+  "070": {
+    "commons_title": "File:A Capriccio with Roman Architecture with Trajan's column Abraham-Louis-Rodolphe Ducros c.1785.jpg",
+    "kind": "drawing",
+    "tag": "sketch",
+    "needs_review": true,
+    "status": "staging_review"
+  },
+  "082": {
+    "commons_title": "File:Roman sculpture from Augustus to Constantine (1907) (14778047611).jpg",
+    "kind": "view",
+    "tag": "view",
+    "needs_review": true,
+    "status": "staging_review"
+  },
+  "084": {
+    "commons_title": "File:Trajan's Column - NMR - panel 084 A.jpg",
+    "kind": "panel",
+    "tag": "nmr",
+    "catalog_ref": "panel 084 A",
+    "needs_review": true,
+    "status": "staging_review"
+  },
+  "003": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_003_raw.png",
+    "status": "staging_review"
+  },
+  "006": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_006_raw.jpg",
+    "status": "staging_review"
+  },
+  "007": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_007_raw.jpg",
+    "status": "staging_review"
+  },
+  "008": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_008_raw.jpg",
+    "status": "staging_review"
+  },
+  "009": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_009_raw.jpg",
+    "status": "staging_review"
+  },
+  "011": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_011_raw.png",
+    "status": "staging_review"
+  },
+  "013": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_013_raw.jpg",
+    "status": "staging_review"
+  },
+  "019": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_019_raw.jpg",
+    "status": "staging_review"
+  },
+  "021": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_021_raw.png",
+    "status": "staging_review"
+  },
+  "030": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_030_raw.jpg",
+    "status": "staging_review"
+  },
+  "031": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_031_raw.jpg",
+    "status": "staging_review"
+  },
+  "032": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_032_raw.jpg",
+    "status": "staging_review"
+  },
+  "033": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_033_raw.jpg",
+    "status": "staging_review"
+  },
+  "034": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_034_raw.jpg",
+    "status": "staging_review"
+  },
+  "035": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_035_raw.jpg",
+    "status": "staging_review"
+  },
+  "036": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_036_raw.jpg",
+    "status": "staging_review"
+  },
+  "037": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_037_raw.jpg",
+    "status": "staging_review"
+  },
+  "039": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_039_raw.jpg",
+    "status": "staging_review"
+  },
+  "042": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_042_raw.jpg",
+    "status": "staging_review"
+  },
+  "046": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_046_raw.jpg",
+    "status": "staging_review"
+  },
+  "051": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_051_raw.jpg",
+    "status": "staging_review"
+  },
+  "056": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_056_raw.jpg",
+    "status": "staging_review"
+  },
+  "059": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_059_raw.jpg",
+    "status": "staging_review"
+  },
+  "060": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_060_raw.jpg",
+    "status": "staging_review"
+  },
+  "061": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_061_raw.jpg",
+    "status": "staging_review"
+  },
+  "063": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_063_raw.jpg",
+    "status": "staging_review"
+  },
+  "065": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_065_raw.jpg",
+    "status": "staging_review"
+  },
+  "067": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_067_raw.jpg",
+    "status": "staging_review"
+  },
+  "068": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_068_raw.jpg",
+    "status": "staging_review"
+  },
+  "071": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_071_raw.jpg",
+    "status": "staging_review"
+  },
+  "073": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_073_raw.jpg",
+    "status": "staging_review"
+  },
+  "074": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_074_raw.jpg",
+    "status": "staging_review"
+  },
+  "078": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_078_raw.jpg",
+    "status": "staging_review"
+  },
+  "079": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_079_raw.jpg",
+    "status": "staging_review"
+  },
+  "081": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_081_raw.jpg",
+    "status": "staging_review"
+  },
+  "085": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_085_raw.jpg",
+    "status": "staging_review"
+  },
+  "086": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_086_raw.jpg",
+    "status": "staging_review"
+  },
+  "087": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_087_raw.jpg",
+    "status": "staging_review"
+  },
+  "090": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_090_raw.jpg",
+    "status": "staging_review"
+  },
+  "091": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_091_raw.jpg",
+    "status": "staging_review"
+  },
+  "092": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_092_raw.jpg",
+    "status": "staging_review"
+  },
+  "093": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_093_raw.jpg",
+    "status": "staging_review"
+  },
+  "095": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_095_raw.jpg",
+    "status": "staging_review"
+  },
+  "096": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_096_raw.jpg",
+    "status": "staging_review"
+  },
+  "097": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_097_raw.jpg",
+    "status": "staging_review"
+  },
+  "098": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_098_raw.jpg",
+    "status": "staging_review"
+  },
+  "099": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_099_raw.jpg",
+    "status": "staging_review"
+  },
+  "100": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_100_raw.jpg",
+    "status": "staging_review"
+  },
+  "101": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_101_raw.jpg",
+    "status": "staging_review"
+  },
+  "102": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_102_raw.jpg",
+    "status": "staging_review"
+  },
+  "103": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_103_raw.jpg",
+    "status": "staging_review"
+  },
+  "104": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_104_raw.jpg",
+    "status": "staging_review"
+  },
+  "105": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_105_raw.jpg",
+    "status": "staging_review"
+  },
+  "106": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_106_raw.jpg",
+    "status": "staging_review"
+  },
+  "107": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_107_raw.jpg",
+    "status": "staging_review"
+  },
+  "108": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_108_raw.jpg",
+    "status": "staging_review"
+  },
+  "109": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_109_raw.jpg",
+    "status": "staging_review"
+  },
+  "110": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_110_raw.jpg",
+    "status": "staging_review"
+  },
+  "111": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_111_raw.jpg",
+    "status": "staging_review"
+  },
+  "112": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_112_raw.jpg",
+    "status": "staging_review"
+  },
+  "113": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_113_raw.jpg",
+    "status": "staging_review"
+  },
+  "114": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_114_raw.jpg",
+    "status": "staging_review"
+  },
+  "115": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_115_raw.jpg",
+    "status": "staging_review"
+  },
+  "117": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_117_raw.jpg",
+    "status": "staging_review"
+  },
+  "118": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_118_raw.jpg",
+    "status": "staging_review"
+  },
+  "119": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_119_raw.jpg",
+    "status": "staging_review"
+  },
+  "123": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_123_raw.jpg",
+    "status": "staging_review"
+  },
+  "125": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_125_raw.jpg",
+    "status": "staging_review"
+  },
+  "126": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_126_raw.jpg",
+    "status": "staging_review"
+  },
+  "127": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_127_raw.jpg",
+    "status": "staging_review"
+  },
+  "128": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_128_raw.jpg",
+    "status": "staging_review"
+  },
+  "129": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_129_raw.jpg",
+    "status": "staging_review"
+  },
+  "130": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_130_raw.jpg",
+    "status": "staging_review"
+  },
+  "132": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_132_raw.jpg",
+    "status": "staging_review"
+  },
+  "134": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_134_raw.jpg",
+    "status": "staging_review"
+  },
+  "137": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_137_raw.jpg",
+    "status": "staging_review"
+  },
+  "140": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_140_raw.jpg",
+    "status": "staging_review"
+  },
+  "144": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_144_raw.jpg",
+    "status": "staging_review"
+  },
+  "145": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_145_raw.jpg",
+    "status": "staging_review"
+  },
+  "146": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_146_raw.jpg",
+    "status": "staging_review"
+  },
+  "147": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_147_raw.jpg",
+    "status": "staging_review"
+  },
+  "148": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_148_raw.jpg",
+    "status": "staging_review"
+  },
+  "149": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_149_raw.jpg",
+    "status": "staging_review"
+  },
+  "150": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_150_raw.jpg",
+    "status": "staging_review"
+  },
+  "152": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_152_raw.jpg",
+    "status": "staging_review"
+  },
+  "153": {
+    "tag": "raw",
+    "kind": "staging_raw",
+    "staging_file": "images/scenes/_staging/cand_153_raw.jpg",
+    "status": "staging_review"
+  },
+  "005": {
+    "status": "pending_manual_plate"
+  },
+  "026": {
+    "status": "pending_manual_plate"
+  },
+  "027": {
+    "status": "pending_manual_plate"
+  },
+  "045": {
+    "status": "pending_manual_plate"
+  },
+  "049": {
+    "status": "pending_manual_plate"
+  },
+  "050": {
+    "status": "pending_manual_plate"
+  },
+  "055": {
+    "status": "pending_manual_plate"
+  },
+  "072": {
+    "status": "pending_manual_plate"
+  },
+  "075": {
+    "status": "pending_manual_plate"
+  },
+  "076": {
+    "status": "pending_manual_plate"
+  },
+  "077": {
+    "status": "pending_manual_plate"
+  },
+  "080": {
+    "status": "pending_manual_plate"
+  },
+  "083": {
+    "status": "pending_manual_plate"
+  },
+  "088": {
+    "status": "pending_manual_plate"
+  },
+  "089": {
+    "status": "pending_manual_plate"
+  },
+  "094": {
+    "status": "pending_manual_plate"
+  },
+  "116": {
+    "status": "pending_manual_plate"
+  },
+  "120": {
+    "status": "pending_manual_plate"
+  },
+  "121": {
+    "status": "pending_manual_plate"
+  },
+  "122": {
+    "status": "pending_manual_plate"
+  },
+  "124": {
+    "status": "pending_manual_plate"
+  },
+  "131": {
+    "status": "pending_manual_plate"
+  },
+  "133": {
+    "status": "pending_manual_plate"
+  },
+  "135": {
+    "status": "pending_manual_plate"
+  },
+  "136": {
+    "status": "pending_manual_plate"
+  },
+  "138": {
+    "status": "pending_manual_plate"
+  },
+  "139": {
+    "status": "pending_manual_plate"
+  },
+  "141": {
+    "status": "pending_manual_plate"
+  },
+  "142": {
+    "status": "pending_manual_plate"
+  },
+  "143": {
+    "status": "pending_manual_plate"
+  },
+  "151": {
+    "status": "pending_manual_plate"
+  },
+  "154": {
+    "status": "pending_manual_plate"
+  },
+  "155": {
+    "status": "pending_manual_plate"
   }
 }
