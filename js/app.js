@@ -197,7 +197,8 @@ function getSceneImage(scene) {
 }
 
 
-let sceneManifest = {};
+// duplicate sceneManifest removed
+
 
 async function loadSceneManifest() {
   try {
