@@ -232,3 +232,71 @@ render();
   render();
 })();
 
+
+// SPIR155: ficha de sala, navegação sequencial e confirmação de reset
+(function enhanceSpir155Modal() {
+  const prevBtn = document.getElementById('prev-scene');
+  const nextBtn = document.getElementById('next-scene');
+  const mediaBox = document.getElementById('modal-media');
+  const dialog = document.getElementById('edit-modal');
+  const titleEl = document.getElementById('modal-title');
+  const resetBtn = document.getElementById('reset-btn');
+
+  function stripTags(html) {
+    const div = document.createElement('div');
+    div.innerHTML = String(html || '');
+    return (div.textContent || '').trim();
+  }
+
+  function currentSceneNum() {
+    const m = (titleEl?.textContent || '').match(/Cena\s+(\d+)/i);
+    return m ? Number(m[1]) : null;
+  }
+
+  function renderModalMedia(num) {
+    if (!mediaBox || !num) return;
+    const key = String(num).padStart(3, '0');
+    const manifest = window.SPIR155_MEDIA?.manifest || {};
+    const entry = manifest[key] || {};
+    const img = window.SPIR155_MEDIA?.getSceneImage?.({ num });
+    const artist = stripTags(entry.artist);
+    const note = entry.review_note ? `<p class="review-alert">${entry.review_note}</p>` : '';
+    const meta = [
+      entry.status ? `Manifesto: ${entry.status}` : 'Manifesto: ausente',
+      entry.license ? `Licença: ${entry.license}` : '',
+      artist ? `Autoria: ${artist}` : ''
+    ].filter(Boolean).join(' • ');
+
+    mediaBox.innerHTML = `
+      ${img ? `<img class="modal-thumb" src="${img.src}" alt="${String(img.title).replace(/"/g, '&quot;')}" onerror="this.remove()" />` : '<div class="scene-placeholder">Sem mídia local</div>'}
+      <small class="modal-meta">${meta}</small>
+      ${note}
+    `;
+  }
+
+  function stepScene(delta) {
+    const num = currentSceneNum();
+    const cards = Array.from(document.querySelectorAll('#content .card[data-num]'));
+    const nums = cards.map(c => Number(c.dataset.num)).filter(Boolean);
+    if (!nums.length) return;
+    const idx = nums.indexOf(num);
+    const nextNum = nums[(idx === -1 ? 0 : idx + delta + nums.length) % nums.length];
+    document.querySelector(`#content .card[data-num="${nextNum}"]`)?.click();
+  }
+
+  prevBtn?.addEventListener('click', () => stepScene(-1));
+  nextBtn?.addEventListener('click', () => stepScene(1));
+
+  if (dialog) {
+    new MutationObserver(() => {
+      if (dialog.open) renderModalMedia(currentSceneNum());
+    }).observe(dialog, { attributes: true, attributeFilter: ['open'] });
+  }
+
+  resetBtn?.addEventListener('click', (e) => {
+    if (!window.confirm('Restaurar todas as 155 cenas para o estado padrão e apagar alterações locais?')) {
+      e.stopImmediatePropagation();
+      e.preventDefault();
+    }
+  }, true);
+})();
