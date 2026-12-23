@@ -1,6 +1,10 @@
 {
   "001": {
-    "status": "not_found"
+    "status": "ok",
+    "file": "images/scenes/scene_001.jpg",
+    "title": "File:Colonna Traiana Santissimo Nome di Maria dome Rome.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Colonna_Traiana_Santissimo_Nome_di_Maria_dome_Rome.jpg/1280px-Colonna_Traiana_Santissimo_Nome_di_Maria_dome_Rome.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "CC0"
   },
   "009": {
     "status": "ok",
