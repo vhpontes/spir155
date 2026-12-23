@@ -195,3 +195,62 @@ function getSceneImage(scene) {
 
   return null;
 }
+
+
+let sceneManifest = {};
+
+async function loadSceneManifest() {
+  try {
+    const res = await fetch('./images/scenes/manifest.json', { cache: 'no-store' });
+    if (!res.ok) return {};
+    const data = await res.json();
+    return data && typeof data === 'object' ? data : {};
+  } catch {
+    return {};
+  }
+}
+
+function getSceneImage(scene) {
+  const num = Number(scene.num ?? scene.id ?? 0);
+  const key = String(num).padStart(3, '0');
+  const entry = sceneManifest[key];
+
+  if (entry && entry.status === 'ok' && entry.file) {
+    const cleanPath = String(entry.file).replace(/^\.?\//, '');
+    return {
+      src: `./${cleanPath}`,
+      title: entry.title || `Cena ${num}`,
+      license: entry.license || 'Wikimedia Commons',
+      isLocal: true
+    };
+  }
+
+  if (scene.source_url) {
+    return { src: scene.source_url, title: `Cena ${num}`, license: '', isLocal: false };
+  }
+
+  return null;
+}
+
+window.SPIR155_MEDIA = Object.assign(window.SPIR155_MEDIA || {}, {
+  loadSceneManifest,
+  getSceneImage,
+  renderSceneThumb(scene) {
+    const img = getSceneImage(scene);
+    if (!img) {
+      return `<div class="scene-placeholder">SPIRAL ${scene.spiral ?? '?'}</div>`;
+    }
+    const alt = String(img.title).replace(/"/g, '&quot;');
+    return `<img class="scene-thumb" src="${img.src}" alt="${alt}" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'scene-placeholder',textContent:'SPIRAL ${scene.spiral ?? '?'}'}))" />`;
+  }
+});
+
+
+(async function bootSceneManifest() {
+  if (typeof window.SPIR155_MEDIA?.loadSceneManifest === 'function') {
+    sceneManifest = await window.SPIR155_MEDIA.loadSceneManifest();
+    if (typeof render === 'function') {
+      render();
+    }
+  }
+})();

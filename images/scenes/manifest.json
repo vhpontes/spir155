@@ -1,69 +1,28 @@
 {
-  "001": {
-    "status": "ok",
-    "file": "images/scenes/scene_001.jpg",
-    "title": "File:Colonna Traiana Santissimo Nome di Maria dome Rome.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Colonna_Traiana_Santissimo_Nome_di_Maria_dome_Rome.jpg/1280px-Colonna_Traiana_Santissimo_Nome_di_Maria_dome_Rome.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "license": "CC0"
+  "010": {
+    "status": "not_found"
   },
-  "009": {
+  "012": {
+    "status": "not_found"
+  },
+  "015": {
+    "status": "not_found"
+  },
+  "018": {
+    "status": "not_found"
+  },
+  "020": {
     "status": "ok",
-    "file": "images/scenes/scene_009.jpg",
-    "title": "File:Trajan's Column - NMR - panel 017 C.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Trajan%27s_Column_-_NMR_-_panel_017_C.jpg/1280px-Trajan%27s_Column_-_NMR_-_panel_017_C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file": "images/scenes/scene_020.jpg",
+    "title": "File:111 Conrad Cichorius, Die Reliefs der Traianssäule, Tafel CXI.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/111_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CXI.jpg/1280px-111_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CXI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "license": "Public domain",
-    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Jmabel\" title=\"User:Jmabel\">Joe Mabel</a>"
+    "artist": "<bdi>Attributed to <a href=\"https://en.wikipedia.org/wiki/en:Apollodorus_of_Damascus\" class=\"extiw\" title=\"w:en:Apollodorus of Damascus\"><span title=\"2nd century Syrian Roman architect and engineer\">Apollodorus of Damascus</span></a></bdi> / <bdi><a href=\"https://en.wikipedia.org/wiki/en:Conrad_Cichorius\" class=\"extiw\" title=\"w:en:Conrad Cichorius\"><span title=\"German historian and classical philologist (1863–1932)\">Conrad Cichorius</span></a></bdi>"
   },
-  "025": {
-    "status": "ok",
-    "file": "images/scenes/scene_025.jpg",
-    "title": "File:Drawing, sketch-book (BM 1898,1123.3.25).jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Drawing%2C_sketch-book_%28BM_1898%2C1123.3.25%29.jpg/1280px-Drawing%2C_sketch-book_%28BM_1898%2C1123.3.25%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "license": "Public domain",
-    "artist": ""
+  "022": {
+    "status": "not_found"
   },
-  "032": {
-    "status": "ok",
-    "file": "images/scenes/scene_032.jpg",
-    "title": "File:Colonna Traiana. Reliëf Plaat nummer 24 Aanval op een Romeins fort (Scène 32), GD004056.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Colonna_Traiana._Reli%C3%ABf_Plaat_nummer_24_Aanval_op_een_Romeins_fort_%28Sc%C3%A8ne_32%29%2C_GD004056.jpg/1280px-Colonna_Traiana._Reli%C3%ABf_Plaat_nummer_24_Aanval_op_een_Romeins_fort_%28Sc%C3%A8ne_32%29%2C_GD004056.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "license": "Public domain"
-  },
-  "046": {
-    "status": "ok",
-    "file": "images/scenes/scene_046.jpg",
-    "title": "File:Drawing, sketch-book (BM 1898,1123.3.25).jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Drawing%2C_sketch-book_%28BM_1898%2C1123.3.25%29.jpg/1280px-Drawing%2C_sketch-book_%28BM_1898%2C1123.3.25%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "license": "Public domain",
-    "artist": ""
-  },
-  "078": {
-    "status": "ok",
-    "file": "images/scenes/scene_078.jpg",
-    "title": "File:Drawing, sketch-book (BM 1898,1123.3.34).jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Drawing%2C_sketch-book_%28BM_1898%2C1123.3.34%29.jpg/1280px-Drawing%2C_sketch-book_%28BM_1898%2C1123.3.34%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "license": "Public domain",
-    "artist": ""
-  },
-  "086": {
-    "status": "ok",
-    "file": "images/scenes/scene_086.jpg",
-    "title": "File:063 Conrad Cichorius, Die Reliefs der Traianssäule, Tafel LXIII.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/063_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXIII.jpg/1280px-063_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXIII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "license": "Public domain"
-  },
-  "146": {
-    "status": "ok",
-    "file": "images/scenes/scene_146.jpg",
-    "title": "File:107 Conrad Cichorius, Die Reliefs der Traianssäule, Tafel CVII.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/107_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CVII.jpg/1280px-107_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CVII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "license": "Public domain"
-  },
-  "155": {
-    "status": "ok",
-    "file": "images/scenes/scene_155.jpg",
-    "title": "File:112 Conrad Cichorius, Die Reliefs der Traianssäule, Tafel CXII.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/112_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CXII.jpg/1280px-112_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CXII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "license": "Public domain"
+  "024": {
+    "status": "not_found"
   }
 }
