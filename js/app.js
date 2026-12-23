@@ -250,6 +250,8 @@ window.SPIR155_MEDIA = Object.assign(window.SPIR155_MEDIA || {}, {
 (async function bootSceneManifest() {
   if (typeof window.SPIR155_MEDIA?.loadSceneManifest === 'function') {
     sceneManifest = await window.SPIR155_MEDIA.loadSceneManifest();
+    window.SPIR155_MEDIA.manifest = sceneManifest;
+    window.dispatchEvent(new Event('SPIR155:manifest-loaded'));
     if (typeof render === 'function') {
       render();
     }
