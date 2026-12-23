@@ -261,9 +261,15 @@ window.SPIR155_MEDIA = Object.assign(window.SPIR155_MEDIA || {}, {
     });
   }
 
-  const target = document.getElementById('content');
-  if (target) {
+  function observeContent() {
+    const target = document.getElementById('content');
+    if (!target) return false;
     new MutationObserver(decorateContent).observe(target, { childList: true, subtree: true });
+    decorateContent();
+    return true;
+  }
+  if (!observeContent()) {
+    document.addEventListener('DOMContentLoaded', observeContent, { once: true });
   }
   window.addEventListener('SPIR155:manifest-loaded', decorateContent);
   setTimeout(decorateContent, 300);
