@@ -80,13 +80,26 @@ function filteredScenes() {
   const q = (els.search?.value || '').trim().toLowerCase();
   const c = els.campaign?.value || 'ALL';
   const st = els.status?.value || 'ALL';
+  const terms = q ? q.split(/[,;\s]+/).map(t => t.replace(/^#/, '').trim()).filter(Boolean) : [];
   return scenes.filter(s => {
     if (c !== 'ALL' && s.campaign !== c) return false;
     if (st !== 'ALL' && s.status !== st) return false;
     if (!q) return true;
     const numStr = String(s.num).padStart(3, '0');
-    return numStr.includes(q) || (s.roman || '').toLowerCase().includes(q) ||
-           (s.title || '').toLowerCase().includes(q) || (s.notes || '').toLowerCase().includes(q);
+    const mEntry = sceneManifest[numStr] || {};
+    const hay = [
+      numStr,
+      String(s.num),
+      s.roman || '',
+      s.title || '',
+      s.notes || '',
+      mEntry.title || '',
+      mEntry.license || ''
+    ].join(' ').toLowerCase();
+    if (terms.length > 1 && terms.every(t => /^\d+$/.test(t))) {
+      return terms.some(t => numStr === t.padStart(3, '0') || String(s.num) === t);
+    }
+    return hay.includes(q);
   });
 }
 
