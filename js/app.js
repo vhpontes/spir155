@@ -254,3 +254,49 @@ window.SPIR155_MEDIA = Object.assign(window.SPIR155_MEDIA || {}, {
     }
   }
 })();
+
+// Auto-bind de miniaturas do manifest.json sem depender da assinatura interna de render()
+(function attachManifestThumbs() {
+  const ROMAN_MAP = {
+    I: 1, IX: 9, XXV: 25, XXXII: 32, XLVI: 46, LXXVIII: 78, LXXXVI: 86, CXLVI: 146, CLV: 155
+  };
+
+  function parseSceneNumber(el) {
+    const attr = el.dataset.scene || el.dataset.num || el.dataset.id;
+    if (attr && /^\d+$/.test(attr)) return Number(attr);
+    const text = (el.textContent || '').trim();
+    const numMatch = text.match(/\b(15[0-5]|1[0-4]\d|[1-9]\d?)\b/);
+    if (numMatch) return Number(numMatch[1]);
+    for (const [rom, val] of Object.entries(ROMAN_MAP)) {
+      if (new RegExp(`\\b${rom}\\b`).test(text)) return val;
+    }
+    return 0;
+  }
+
+  function decorateContent() {
+    const content = document.getElementById('content');
+    if (!content || !window.SPIR155_MEDIA?.getSceneImage) return;
+    const cards = content.querySelectorAll('.card');
+    cards.forEach((card) => {
+      if (card.querySelector('.scene-thumb')) return;
+      const num = parseSceneNumber(card);
+      if (!num) return;
+      const media = window.SPIR155_MEDIA.getSceneImage({ num });
+      if (!media) return;
+      const img = document.createElement('img');
+      img.className = 'scene-thumb';
+      img.src = media.src;
+      img.alt = media.title;
+      img.loading = 'lazy';
+      img.onerror = () => img.remove();
+      card.prepend(img);
+    });
+  }
+
+  const target = document.getElementById('content');
+  if (target) {
+    new MutationObserver(decorateContent).observe(target, { childList: true, subtree: true });
+  }
+  window.addEventListener('SPIR155:manifest-loaded', decorateContent);
+  setTimeout(decorateContent, 300);
+})();
