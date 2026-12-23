@@ -1,0 +1,44 @@
+name: Validate SPIR155 Manifest
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'images/scenes/**'
+      - '.github/workflows/validate-manifest.yml'
+  pull_request:
+    paths:
+      - 'images/scenes/**'
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate manifest.json and local media
+        run: |
+          python3 - << 'EOF'
+          import json
+          from pathlib import Path
+
+          manifest_path = Path("images/scenes/manifest.json")
+          data = json.loads(manifest_path.read_text(encoding="utf-8"))
+          assert isinstance(data, dict), "manifest.json deve ser um objeto JSON"
+
+          errors = []
+          for key, entry in data.items():
+              if not isinstance(entry, dict):
+                  errors.append(f"{key}: entrada inválida")
+                  continue
+              if entry.get("status") == "ok":
+                  file_rel = entry.get("file")
+                  if not file_rel:
+                      errors.append(f"{key}: status ok sem campo file")
+                  elif not Path(file_rel).is_file():
+                      errors.append(f"{key}: arquivo ausente -> {file_rel}")
+
+          if errors:
+              print("\n".join(errors))
+              raise SystemExit(1)
+          print(f"Manifesto válido: {len(data)} entradas verificadas.")
+          EOF
